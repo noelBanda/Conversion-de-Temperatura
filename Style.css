@@ -1,0 +1,18 @@
+body {
+  background: linear-gradient(to right, #f8f9fa, #dee2e6);
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.card-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+button.btn-primary:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+  transition: all 0.3s ease;
+}
